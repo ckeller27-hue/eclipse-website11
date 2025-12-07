@@ -1,0 +1,120 @@
+Folder: eclipse-website
+
+Files included:
+
+1. index.html
+2. style.css
+3. scripts/main.js
+4. images/placeholder.jpg (you can replace with game art)
+
+---
+
+index.html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eclipse: Rise of the Shadow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Eclipse: Rise of the Shadow</h1>
+    <nav>
+      <a href="#concept">Concept</a>
+      <a href="#platform">Platform</a>
+      <a href="#marketing">Marketing</a>
+      <a href="#launch">Launch</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="concept">
+    <h2>Game Concept</h2>
+    <p>Eclipse: Rise of the Shadow is a story-driven action-adventure game with cinematic visuals and dynamic gameplay. Players explore a dark, immersive world filled with mysteries, combat, and rich storytelling.</p>
+    <h3>Development Stages</h3>
+    <ul>
+      <li>Select a concept: Narrative-driven action-adventure</li>
+      <li>Gather information: Research similar games like Assassin's Creed and Elden Ring</li>
+      <li>Start building: Unreal Engine 5 environment and character creation</li>
+      <li>Refine the concept: Incorporate feedback from internal testing</li>
+      <li>Test the game: Closed beta with select players</li>
+      <li>Market the finished product: Social media campaigns, influencer previews, and events</li>
+    </ul>
+  </section>
+
+  <section id="platform">
+    <h2>Platform & Distribution</h2>
+    <p>The game will launch on PC via Steam, PlayStation 5, and Xbox Series X/S. Distribution channels include:</p>
+    <ul>
+      <li>Steam for PC</li>
+      <li>PlayStation Network for PS5</li>
+      <li>Xbox Marketplace for Xbox Series X/S</li>
+      <li>Potential publisher partnerships for extended marketing reach</li>
+    </ul>
+  </section>
+
+  <section id="marketing">
+    <h2>Marketing Strategy</h2>
+    <ul>
+      <li><strong>Target Audience:</strong> Players aged 16–35 who enjoy story-driven, immersive games.</li>
+      <li><strong>Online Presence:</strong> Social media campaigns on YouTube, Instagram, TikTok, Reddit, and Discord.</li>
+      <li><strong>Influencer Partnerships:</strong> Streamers and YouTubers given early access to generate buzz.</li>
+      <li><strong>Content Strategy:</strong> Trailers, developer diaries, gameplay reveals, and convention demos.</li>
+      <li><strong>Pricing & Promotions:</strong> Pre-order bonuses such as exclusive skins and digital soundtracks.</li>
+    </ul>
+  </section>
+
+  <section id="launch">
+    <h2>Launch Strategy</h2>
+    <ul>
+      <li><strong>Pre-Launch:</strong> Beta testing and media previews</li>
+      <li><strong>Launch Week:</strong> Global digital release with live-streamed events</li>
+      <li><strong>Post-Launch:</strong> Updates, DLC announcements, contests, and community engagement</li>
+    </ul>
+    <a href="#contact" class="btn">Join Our Beta</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact & Community</h2>
+    <ul>
+      <li>Email: <a href="mailto:contact@eclipsegame.com">contact@eclipsegame.com</a></li>
+      <li>Discord: <a href="#">Join our server</a></li>
+      <li>Social Media: Instagram, Twitter, TikTok, YouTube</li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2025 Eclipse Game Studio. All rights reserved.
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
+
+---
+
+style.css:
+body { margin: 0; font-family: Arial, sans-serif; background-color: #0b0b0b; color: #f0f0f0; }
+header { background: linear-gradient(90deg, #1f1f1f, #3a3a3a); padding: 20px; text-align: center; }
+header h1 { color: #ff4c00; margin: 0; }
+nav { margin-top: 15px; }
+nav a { color: #f0f0f0; text-decoration: none; margin: 0 15px; font-weight: bold; }
+nav a:hover { color: #ff4c00; }
+section { padding: 60px 40px; max-width: 1000px; margin: 0 auto; }
+h2 { color: #ff4c00; margin-bottom: 20px; }
+ul { margin-left: 20px; margin-bottom: 20px; }
+.btn { display: inline-block; padding: 15px 30px; background-color: #ff4c00; color: #fff; text-decoration: none; border-radius: 5px; }
+.btn:hover { background-color: #e03e00; }
+footer { background-color: #1f1f1f; text-align: center; padding: 20px; font-size: 0.9rem; color: #aaa; }
+
+---
+
+scripts/main.js:
+document.querySelectorAll('nav a').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+  });
+});
